@@ -1,0 +1,41 @@
+stop_id,stop_name,street,zone,on_request
+1,Dworzec Główny,Mickiewicza,A,false
+2,Rynek,Leśna,A,false
+3,Ratusz,Piłsudskiego,A,false
+4,Szpital Miejski,Przemysłowa,A,false
+5,Park Miejski,Jana Pawła II,A,true
+6,Stadion,Kościuszki,A,true
+7,Uniwersytet,Wojska Polskiego,A,false
+8,Politechnika,Przemysłowa,A,false
+9,Galeria Handlowa,Przemysłowa,A,false
+10,Cmentarz Komunalny,3 Maja,A,false
+11,Plac Wolności,Mickiewicza,A,false
+12,Plac Kościuszki,Krótka,A,false
+13,Teatr,Ogrodowa,A,false
+14,Filharmonia,Polna,A,false
+15,Basen,Ogrodowa,A,false
+16,Zajezdnia,Sienkiewicza,A,false
+17,Osiedle Słoneczne,Lipowa,A,true
+18,Osiedle Zielone,Słowackiego,A,false
+19,Osiedle Kwiatowe,Przemysłowa,A,false
+20,Kościół,Sienkiewicza,A,false
+21,Poczta Główna,Szkolna,A,true
+22,Urząd Skarbowy,Lipowa,A,false
+23,Szkoła Podstawowa nr 3,Kościuszki,A,false
+24,Liceum,Leśna,A,true
+25,Biblioteka,Kościuszki,A,false
+26,Targowisko,Piłsudskiego,A,false
+27,Most Kolejowy,3 Maja,A,false
+28,Rondo Solidarności,Lipowa,A,false
+29,Huta,Lipowa,A,false
+30,Elektrownia,Kolejowa,A,false
+31,Strefa Przemysłowa,Kościuszki,B,false
+32,Lotnisko,Krótka,B,false
+33,Las Miejski,Leśna,B,false
+34,Zalew,Sienkiewicza,B,true
+35,Nowa Wieś,Przemysłowa,B,true
+36,Stara Wieś,Ogrodowa,B,true
+37,Pętla Wschód,Słowackiego,B,false
+38,Pętla Zachód,Słowackiego,B,true
+39,Działki,Sienkiewicza,B,false
+40,Gaj,Polna,B,true

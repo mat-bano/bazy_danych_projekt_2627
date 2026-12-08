@@ -1,0 +1,14 @@
+vehicle_id,driving_permissions,type,name,year_of_production,quantity,capacity,is_accessible
+1,bus,autobus,Solaris Urbino 12,2018,11,50,true
+2,bus,autobus,Solaris Urbino 18,2004,15,50,true
+3,bus,autobus,Mercedes-Benz Citaro,2000,8,70,true
+4,bus,autobus,Mercedes-Benz Citaro G,1993,18,50,true
+5,bus,autobus,MAN Lion's City 12,2000,17,60,false
+6,bus,autobus,MAN Lion's City 18,2018,13,60,true
+7,bus,autobus,Volvo 7900 Hybrid,1990,19,70,false
+8,tram,tramwaj,PESA Tramway,1996,10,70,true
+9,tram,tramwaj,Solaris Tramino,1984,4,50,true
+10,tram,tramwaj,Moderus Gamma,2015,9,70,true
+11,tram,tramwaj,Alstom Citadis,2002,10,60,true
+12,train,pociąg,EN57AL,1991,7,210,true
+13,train,pociąg,Newag Impuls,2009,7,230,true
