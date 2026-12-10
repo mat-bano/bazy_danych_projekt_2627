@@ -12,11 +12,11 @@ create table if not exists public.stops (
 );
 
 create table if not exists public.employees (
-  first_name character varying null,
-  last_name character varying null,
-  eid integer not null,
-  raports_to integer null,
-  driving_permissions character varying null,
+  first_name character varying NOT null,
+  last_name character varying NOT null,
+  eid integer NOT null,
+  raports_to integer ON DEFAULT SET null,
+  driving_permissions character varying ON DEFAULT SET null,
   constraint employees_pkey primary key (eid)
 );
 
