@@ -6,9 +6,10 @@ create table if not exists public.stops (
   stop_id integer NOT null,
   stop_name character varying(50),
   street character varying(50),
-  zone character varying(1),
-  on_request boolean,
+  zone character varying(1) ON DEFAULT SET 'A',
+  on_request boolean NOT NULL,
   constraint stops_pkey primary key (stop_id)
+  constraint stop_id_check CHECK (stop_id > 0)
 );
 
 create table if not exists public.employees (
@@ -36,7 +37,7 @@ create table if not exists public.vehicles (
 );
 
 create table if not exists public.lines (
-  line_id integer not null,
+  line_id integer NOT null,
   line_number integer,
   type character varying(40),
   first_stop_id integer,
